@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ artist.name }}</h2>
+
+<p>{{ artist.description }}</p>
+
+<h3>Álbumes</h3>
+<ul>
+{% for album in artist.albums.all %}
+    <li><a href="{% url 'album_detail' album.id %}">{{ album.title }}</a></li>
+{% empty %}
+    <li>No hay álbumes registrados.</li>
+{% endfor %}
+</ul>
+
+{% endblock %}

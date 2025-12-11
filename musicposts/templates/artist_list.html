@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Artistas{% endblock %}
+{% block content %}
+<h2>Artistas</h2>
+
+<form method="get">
+    <input type="text" name="q" placeholder="Buscar artista..." value="{{ request.GET.q }}">
+
+    <button type="submit">Buscar</button>
+</form>
+
+<ul>
+    {% for artist in artists %}
+        <li><p><a href="{% url 'artist_detail' artist.id %}">{{ artist.name }}</a></p></li>
+    {% empty %}
+        <li>No hay artistas.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

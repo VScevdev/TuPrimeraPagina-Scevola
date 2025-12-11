@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{ post.title }}</h2>
+<p>{{ post.created_at }}</p>
+
+<hr>
+
+<p>{{ post.body }}</p>
+
+{% if post.artist %}
+    <p><strong>Artista:</strong> <a href="{% url 'artist_detail' post.artist.id %}">{{ post.artist }}</a></p>
+{% endif %}
+
+{% if post.album %}
+    <p><strong>Álbum:</strong> <a href="{% url 'album_detail' post.album.id %}">{{ post.album }}</a></p>
+{% endif %}
+
+{% if post.song %}
+    <p><strong>Canción:</strong> <a href="{% url 'song_detail' post.song.id %}">{{ post.song }}</a></p>
+{% endif %}
+
+{% endblock %}

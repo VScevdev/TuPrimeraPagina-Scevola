@@ -1,0 +1,170 @@
+/* ----- General ----- */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0f0f0f; /* casi negro */
+    color: #e5dfc5;      /* crema RYM */
+    font-family: "Segoe UI", Arial, sans-serif;
+    height: 98vh;
+}
+
+title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ----- Header ----- */
+header {
+    background: #1a1a1a;
+    padding: 20px;
+    border-bottom: 1px solid #2b2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+h1 {
+    margin: 0;
+    color: #e5dfc5;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ----- Navbar ----- */
+nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: #c2bba3;
+    margin-right: 18px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* ----- Main Box ----- */
+main {
+    background: #161616;
+    padding: 25px;
+    max-width: 950px;
+    margin: 25px auto;
+    border-radius: 6px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.5);
+}
+
+/* ----- Headings ----- */
+h2, h3, h4 {
+    color: #e5dfc5;
+    border-bottom: 1px solid #2d2d2d;
+    padding-bottom: 5px;
+}
+
+/* ----- Tables (listas tipo RYM) ----- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    border-bottom: 1px solid #232323;
+}
+
+table th {
+    background: #202020;
+    text-align: left;
+    color: #dcd4b8;
+    font-weight: 500;
+}
+
+table tr:nth-child(even) {
+    background: #141414;
+}
+
+table tr:hover {
+    background: #1e1e1e;
+}
+
+/* ----- Forms ----- */
+form>div {
+    margin-bottom: 20px;
+}
+
+input, select, textarea {
+    background: #0f0f0f;
+    color: #e5dfc5;
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #2d2d2d;
+    margin: 1rem;
+    border-radius: 4px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #5d85c3; /* acento azul RYM */
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    margin-left: 1rem;
+}
+
+/* ----- Buttons ----- */
+button, input[type="submit"] {
+    background: #2f2f2f;
+    color: #e5dfc5;
+    padding: 10px 16px;
+    border: 1px solid #434343;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: 1rem;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #3b3b3b;
+    border-color: #5d85c3;
+}
+
+.post-btn {
+    margin-bottom: 1rem;
+}
+
+/* ----- Inputs search ----- */
+input[type="text"] {
+    max-width: 300px;
+}
+
+/* ----- Centering forms ----- */
+a {
+    color: #c2bba3;
+    margin-right: 18px;
+    text-decoration: none;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+a:hover {
+    color: #ffffff;
+}

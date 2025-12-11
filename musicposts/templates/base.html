@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}MusicPost{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'musicposts/style.css' %}">
+</head>
+<body>
+    <h1>MusicPost</h1>
+
+    <nav>
+        <a href="/artists/">|Artistas|</a> |
+        <a href="/albums/">Álbumes|</a> |
+        <a href="/songs/">Canciones|</a> |
+        <a href="/posts/">Posts|</a> |
+        <a href="/artist/new/">Crear Artista|</a> |
+        <a href="/album/new/">Crear Álbum|</a> |
+        <a href="/song/new/">Crear Canción|</a> |
+        <a href="/post/new/">Crear Post|</a>
+    </nav>
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+</body>
+</html>
